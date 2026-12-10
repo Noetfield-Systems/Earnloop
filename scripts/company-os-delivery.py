@@ -13,7 +13,7 @@ import urllib.parse
 import urllib.request
 import urllib.error
 
-API = "https://noetfield-agent-fabric-staging-staging.up.railway.app/api/internal/v1/company-delivery"
+API = "https://agent-fabric.noetfield.com/api/internal/v1/company-delivery"
 REPO = "Noetfield-Systems/Earnloop"
 HEX = re.compile(r"^[0-9a-f]{32}$")
 SHA = re.compile(r"^[a-f0-9]{40}$")

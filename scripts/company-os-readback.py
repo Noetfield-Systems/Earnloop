@@ -13,7 +13,7 @@ import subprocess
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
-API = "https://noetfield-agent-fabric-staging-staging.up.railway.app/api/internal/v1/company-delivery"
+API = "https://agent-fabric.noetfield.com/api/internal/v1/company-delivery"
 HEXSHA = re.compile(r"^[a-f0-9]{40}$")
 
 def shell(*args, timeout=200):
