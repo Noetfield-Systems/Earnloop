@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
     paths: [".github/workflows/company-os-delivery.yml", "scripts/company-os-closeout.py", "scripts/company-os-release.py", "scripts/launch-factory-source-status.py"]
-  schedule:
-    - cron: "*/15 * * * *"
+  # Scheduled polling paused 2027-01-02 UTC: repeated same-source /claim requests returned HTTP 403.
+  # Keep owner-authenticated issues, workflow_dispatch, push, and pull_request policy tests; restore after OIDC scope readback.
   workflow_dispatch: {}
   issues:
     types: [opened]
