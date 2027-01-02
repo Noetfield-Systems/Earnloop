@@ -13,3 +13,7 @@ Primary launch objective: a public, attractive, mobile-first, community-first re
 5. Real provider onboarding, attributed conversion, reversal/settlement, funded user rewards, verified positive unit economics and acquisition channel from actual competitors.
 
 Before declaring ready: show tests, real website status, product user flow and verified external user/provider evidence. Never ask the Founder to repeat Token / Airdrop / Referral / User acquisition as requirements. Work in existing source, storage, Company OS and Railway service; do not make another clone.
+
+## Organization preflight (authorized agents)
+
+First resolve current organization Founder Intent and permitted role-scoped Founder Brain context through the existing organization entrypoint on every prompt and handoff; daily reconciliation supplements this. Preserve privacy: this public document holds no internal directives or access data. Execute already authorized work, resolve technical blockers, and conclude each prompt with concise auditable evidence/criteria, chosen posture compared with conservative, moderate and frontier alternatives, opportunity cost, constraints, stretch path, acceptance and actual result. This instruction does not grant authority.
